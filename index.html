@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Agency</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+
+<body class="m-0 p-0 img">
+    <!--begging -->
+    <!--<div class="bg-blue-600 text-white p-4 rounded text-center">
+    <header class="w-full p-2 bg-amber-50">
+        <div class="flex justify-between items-center text-cente  py-2">
+            <h1 class="ml-20 flex  text-xl text-red-900 font-extrabold">KLEANITY</h1>
+            <P class="w-100">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores quidem modi, obcaecati
+                sunt eius ullam mole
+            </P>
+        </div>
+
+        <div class="flex justify-between px-20 bg-gray-700 h-10 items-center m-0">
+            <ul class="flex w-80 space-x-20 ">
+                <li class="text-white">Home</li>
+                <li class="text-white">pages</li>
+                <li class="text-white">Portfolio</li>
+                <li class="text-white">Features</li>
+            </ul>
+            <div class="text-[#fff]">Search</div>
+        </div>
+    </header>
+
+        Hello Tailwind!
+    </div>
+
+    <div class="w-full border-2 border[#ffff] rounded-2xl mt-20 h-60">
+        <div class="w-full bg-red-500 border-0 flex items-center h-20 justify-center">RED</div>
+        <div class="w-full bg-yellow-300 text-center h-20 text-black-500 flex items-center justify-center">YELLOW</div>
+        <div class="w-full  bg-green-500 text-center h-20 flex items-center justify-center">GREEN</div>
+    </div>-->
+    <!--=============hero sectio=====================-->
+    <section class="min-h-screen bg-[url('./resources/hero-section-bg-img.png')] bg-cover bg-center bg-no-repeat">
+        <header class="flex justify-between p-5">
+            <div class="flex space-x-1.5">
+                <img src="/resources/Vector.png" alt="logo here">
+                <img src="/resources/Text.png" alt="">
+            </div>
+            <nav class="flex flex-col justify-center items-center">
+                <ul class="flex max-w-80 min-w-155 justify-evenly items-center">
+                    <li><a class="text-white text-lg hover:text-blue-500" href="#">Home</a></li>
+                    <li><a class="text-white text-lg hover:text-blue-500" href="#">Destination</a></li>
+                    <li><a class="text-white text-lg hover:text-blue-500" href="#">Tour Types</a></li>
+                    <li><a class="text-white text-lg hover:text-blue-500" href="#">Blog</a></li>
+                    <li><a class="text-white text-lg hover:text-blue-500" href="#">Contact Us</a></li>
+                </ul>
+                <img class="max-w-100 h-1.5 pt-1" src="resources/Line.png" alt="">
+            </nav>
+            <div class="flex w-20 justify-evenly">
+                <img class="w-5 h-5" src="resources/search icon.png" alt="search icon">
+                <img class="w-5 h-5" src="resources/log icon.png" alt="logins icon">
+            </div>
+        </header>
+
+        <!--content-->
+        <div class="flex justify-around mt-25">
+            <!--right side content-->
+            <div class="w-100">
+                <h1 class="text-white  max-w-110 text-5xl text-left font-extrabold">
+                    Dare to <span class="text-purple-200">Live</span>
+                    the Life you’ve
+                    <span class="text-purple-200"> wanted</span>
+                </h1>
+                <p class="text-white pt-6 text-xl">
+                    We would love to help you realize your travel dreams, to start a new. Take the first steps towards
+                    making your dream a reality.
+                </p>
+                <!--=======buttons==============-->
+                <div class="flex w-full justify-between mt-10">
+                    <h3
+                        class="flex text-l w-40 text-center items-center bg-[#3FD0D4] text-white h-8 rounded justify-around px-5 hover:bg-white hover:text-blue-700 hover:shadow-amber-700 hover:cursor-pointer">
+                        Watch Video <img class="w-5 h-3" src="resources/arrow.png" alt="arrow"></h3>
+                    <div
+                        class="flex text-l w-40 text-center text-white text-lg justify-center items-center border rounded">
+                        <img class="w-6 h-5 " src="resources/Play Icon.png" alt="play icon">Watch Video</div>
+                </div>
+            </div>
+
+            <!--right side content-->
+
+            <!--Text and buttons container-->
+            <div class="flex justify-center items-center bg-[#43a9f294] w-80 h-90 rounded">
+                <!--inner container-->
+                <div class="w-65 h-80">
+                    <h1 class="text-white text-3xl text-center font-bold mb-8">Book Perfect Tour</h1>
+                    <!--destination fill-->
+                    <div class="w-full border flex justify-between p-2 border-white rounded">
+                        <input class="w-full h-full outline-0 text-white" type="text" placeholder="Destination" required>
+                        <img class=" h-6" src="resources/loaction-icon.png" alt="loaction-icon here">
+                    </div>
+
+                    <!--Type of Tour fill-->
+                    <div class="w-full border flex justify-between p-2 border-white rounded mt-5">
+                        <input class="w-full h-full outline-0 text-white" type="text" placeholder="Tour Type" required>
+                    </div>
+
+                    <!--month of tour-->
+                    <div class="w-full border flex justify-between p-2 border-white rounded mt-5">
+                        <input class="w-full h-full outline-0 text-white" type="month" placeholder="--month" required>
+                    </div>
+
+                    <!--Price for your-->
+                    <div class="flex w-full justify-center text-2xl my-2 text-white">
+                        <p class="">Price:</p>
+                        <h1 class="">00</h1>
+                    </div>
+
+                    <div class="w-full h-10 text-white flex justify-center space-x-8 text-xl font-bold items-center bg-[#3FD0D4] rounded " >BOOK NOW <img class="w-5 ml-2" src="resources/arrow.png" alt="arrow here"></div>
+                </div>
+            </div>
+
+
+
+        </div>
+    </section>
+</body>
+
+</html>
